@@ -1,0 +1,106 @@
+{
+ "tasks": [
+  {
+   "date": "2026-12-27",
+   "done": [],
+   "lead": 10,
+   "repeat": "",
+   "time": "12:00",
+   "title": "Church",
+   "id": "tmy0cbomtrs2h"
+  },
+  {
+   "date": "2026-12-23",
+   "done": [],
+   "lead": 10,
+   "repeat": "",
+   "time": "14:00",
+   "title": "Clean room",
+   "id": "tmy0cfzkpe7is"
+  },
+  {
+   "date": "2026-12-23",
+   "done": [],
+   "lead": 10,
+   "repeat": "daily",
+   "time": "20:00",
+   "title": "Read",
+   "id": "tmy0cd15oeozm"
+  }
+ ],
+ "habits": [
+  {
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "done": [],
+   "focus": "",
+   "mins": 20,
+   "name": "Piano",
+   "time": "17:00",
+   "type": "habit",
+   "id": "h-piano"
+  }
+ ],
+ "settings": {
+  "alerts": true,
+  "appName": "Momentum",
+  "bar": true,
+  "bg": "oled",
+  "clock": "12",
+  "color": "#8fb4ff",
+  "dayStart": "6",
+  "dayView": "timeline",
+  "density": "normal",
+  "first": "0",
+  "focus": 25,
+  "font": "inter",
+  "greet": true,
+  "habitsOnDay": true,
+  "hourH": "68",
+  "hw": "16:00",
+  "lead": "10",
+  "lists": [
+   {
+    "color": "#8fb4ff",
+    "id": "school",
+    "name": "School"
+   },
+   {
+    "color": "#7fd6b5",
+    "id": "personal",
+    "name": "Personal"
+   }
+  ],
+  "log": {},
+  "motto": "",
+  "name": "Eric",
+  "note": "",
+  "off": [],
+  "order": [
+   "now",
+   "progress",
+   "top",
+   "agenda",
+   "overdue",
+   "habits",
+   "week",
+   "note",
+   "alerts"
+  ],
+  "other": "10:00",
+  "radius": "12px",
+  "showDone": true,
+  "size": "1",
+  "sound": true,
+  "start": "day",
+  "tabHabits": true,
+  "tabStats": true
+ }
+}
